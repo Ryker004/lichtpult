@@ -1,0 +1,4 @@
+/programm/*.exe
+/programm/*.dll
+/programm/*.config
+daten/

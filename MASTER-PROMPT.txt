@@ -1,0 +1,11 @@
+﻿Ich möchte das Programm „Lichtpult“ einrichten, damit lässt sich das ganze Licht am PC steuern. Es liegt hier: https://github.com/Ryker004/lichtpult
+Lade die ZIP-Datei der neuesten Version unter „Releases“ in meine Downloads und entpack sie dort.
+
+Richte es bitte komplett für mich ein und pass es an meine Geräte an:
+
+1. Lies die Datei „FÜR CLAUDE.md“ in dem Ordner und halte dich an die Regeln darin. Schau in die Skripte, ob sie wirklich nur das tun, was dort steht, und sag mir in zwei, drei Sätzen, was auf meinem PC verändert wird.
+2. Sieh nach, welche Geräte mit Licht mein PC hat. Das Programm wurde für andere Geräte gebaut. Frag mich, welche davon mitmachen sollen.
+3. Sag mir ehrlich, was davon geht und welchen Weg du empfiehlst. Schick meinen Geräten keine geratenen Befehle.
+4. Bau es um, installier es und geh die Farben mit mir durch, bis alles stimmt.
+
+Ich kann nicht programmieren, also erklär es einfach und übernimm die Technik. Frag mich, bevor du etwas installierst, beendest oder überschreibst, das schon auf meinem PC ist.
